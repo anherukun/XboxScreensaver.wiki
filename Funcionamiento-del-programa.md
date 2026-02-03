@@ -68,3 +68,34 @@ private void Saver_Closing(object? sender, EventArgs e)
     this.Shutdown();
 }
 ```
+
+## Método ```Preview()```
+
+Método encargado de mostrar una vista previa en el HWND proporcionado en los ```args```. El método confirma que reciba 2 argumentos: uno es el desencadenador ```/c``` de la línea de comandos y el otro es el HWND.
+
+Una vez separados los argumentos y extraído el HWND se carga el ```PreviewHandle``` y se le pasa como parámetro y se muestra la vista previa.
+
+```c#
+private void Preview(string[] args)
+{
+    if (args.Length < 2)
+        return;
+
+    if (!IntPtr.TryParse(args[1], out var previewHandle))
+        return;
+
+    var previewWindow = new PreviewWindow(previewHandle);
+    previewWindow.Show();
+}
+```
+
+## Método ```OnStartup()```
+
+Método del ciclo de vida del programa, este es llamado automáticamente siempre que es ejecutado el programa por primera vez. Este metodo recibe argumentos de línea de comandos, ej. ```C:\Windows\System32\XScreensaver.scr /c```
+
+El programa recibe los siguientes argumentos en la línea de comandos:
+
+
+* ```/c```: Para lanzar el panel de configuracion.
+* ```/s```: Para lanzar el protector de pantalla.
+* ```/p [HWND]```: Para mostrar la vista previa del protector de pantalla en UI del panel de configuración de protector de pantalla de Windows.
