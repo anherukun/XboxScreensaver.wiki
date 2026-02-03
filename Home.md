@@ -2,7 +2,7 @@
 
 XScreensaver es un protector de pantalla para Windows 10/11. Se ejecuta en la arquitectura de aplicaciones Win32, codificado en leguaje C# para la lógica del programa y WPF para el UI.
 
-## Características del protector de pantalla:
+## Características del protector de pantalla
 * Soporte de idioma automatico: Español e Ingles.
 * Auto-deteccion del acento de color (Manual y Automatico).
 * Compatibilidad con control de juegos (XInput) y teclado.
