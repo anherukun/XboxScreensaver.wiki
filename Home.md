@@ -16,3 +16,6 @@ XScreensaver es un protector de pantalla para Windows 10/11. Se ejecuta en la ar
 * 5 MB de Almacenamiento
 * 1 GB de Memoria Ram
 * DirectX 11
+
+## Descarga
+Podrás descargar el protector de pantalla directamente en este repositorio de GitHub en la sección de [Lanzamientos](https://github.com/anherukun/XboxScreensaver/releases)
