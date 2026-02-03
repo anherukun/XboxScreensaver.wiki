@@ -3,23 +3,28 @@ El punto de arranque del programa esta en la clase `App`
 ```C#
 public partial class App : Application
 {
+
     private void RunSaver()
     {
+
         //...
     }
 
     private void LaunchConfig()
     {
+
         //...
     }
 
     private void Saver_Closing(object? sender, EventArgs e)
     {
+
         //...
     }
 
     private void Preview(string[] args)
     {
+
         //...
     }
 
@@ -29,7 +34,9 @@ public partial class App : Application
 
         //...
     }
+
 }
+
 ```
 
 ## Método `RunSaver()`
@@ -51,8 +58,10 @@ Método que tiene la tarea de mostrar una mensaje emergente al usuario cuando in
 ```c#
 private void LaunchConfig()
 {
+
     MessageBox.Show("This screensaver has no options that you can set yet.", "No options", MessageBoxButton.OK, MessageBoxImage.Information);
     this.Shutdown();
+
 }
 
 ```
@@ -77,6 +86,7 @@ Una vez separados los argumentos y extraído el HWND se carga el `PreviewHandle`
 ```c#
 private void Preview(string[] args)
 {
+
     if (args.Length < 2)
         return;
 
@@ -85,6 +95,7 @@ private void Preview(string[] args)
 
     var previewWindow = new PreviewWindow(previewHandle);
     previewWindow.Show();
+
 }
 
 ```
@@ -144,4 +155,20 @@ protected override void OnStartup(StartupEventArgs e)
                 break;
         }
 }
+```
+
+## App.xaml
+
+En el `xaml` se establece el `ShutdownMode` como `OnMainWindowClose` . Asi el programa se terminara completamente cuando la ventana principal sea cerrada por el usuario.
+
+```xaml
+<Application x:Class="Screensaver.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:Screensaver"
+             ShutdownMode="OnMainWindowClose">
+    <Application.Resources>
+         
+    </Application.Resources>
+</Application>
 ```
