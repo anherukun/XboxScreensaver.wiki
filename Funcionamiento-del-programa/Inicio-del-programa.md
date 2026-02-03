@@ -6,25 +6,21 @@ public partial class App : Application
 
     private void RunSaver()
     {
-
         //...
     }
 
     private void LaunchConfig()
     {
-
         //...
     }
 
     private void Saver_Closing(object? sender, EventArgs e)
     {
-
         //...
     }
 
     private void Preview(string[] args)
     {
-
         //...
     }
 
