@@ -95,7 +95,8 @@ Método del ciclo de vida del programa, este es llamado automáticamente siempre
 
 El programa recibe los siguientes argumentos en la línea de comandos:
 
-
-* ```/c```: Para lanzar el panel de configuracion.
-* ```/s```: Para lanzar el protector de pantalla.
-* ```/p [HWND]```: Para mostrar la vista previa del protector de pantalla en UI del panel de configuración de protector de pantalla de Windows.
+| Argumento | Descripción |
+| --------- | ----------- |
+| `/c`  | Lanza el panel de configuración  |
+| `/s`  | Lanza el protector de pantalla   |
+| `/p [HWND]`  | Muestra la vista previa del protector de pantalla en UI del panel de configuración de protector de pantalla de Windows  |
