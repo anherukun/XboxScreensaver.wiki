@@ -33,3 +33,16 @@ El punto de arranque del programa esta en la clase ```App```
         }
     }
 ```
+
+## Metodo ```RunSaver()```
+
+```c#
+private void RunSaver()
+        {
+            var saver = new MainWindow();
+            //this.MainWindow = saver;
+
+            saver.Show();
+            //saver.Closing += Saver_Closing;
+        }
+```
