@@ -3,7 +3,6 @@ El punto de arranque del programa esta en la clase `App`
 ```C#
 public partial class App : Application
 {
-
     private void RunSaver()
     {
         //...
@@ -30,9 +29,7 @@ public partial class App : Application
 
         //...
     }
-
 }
-
 ```
 
 ## Método `RunSaver()`
@@ -54,10 +51,8 @@ Método que tiene la tarea de mostrar una mensaje emergente al usuario cuando in
 ```c#
 private void LaunchConfig()
 {
-
     MessageBox.Show("This screensaver has no options that you can set yet.", "No options", MessageBoxButton.OK, MessageBoxImage.Information);
     this.Shutdown();
-
 }
 
 ```
@@ -82,7 +77,6 @@ Una vez separados los argumentos y extraído el HWND se carga el `PreviewHandle`
 ```c#
 private void Preview(string[] args)
 {
-
     if (args.Length < 2)
         return;
 
@@ -91,7 +85,6 @@ private void Preview(string[] args)
 
     var previewWindow = new PreviewWindow(previewHandle);
     previewWindow.Show();
-
 }
 
 ```
