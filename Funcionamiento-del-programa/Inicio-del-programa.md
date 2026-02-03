@@ -1,5 +1,3 @@
-# Inicio del programa
-
 El punto de arranque del programa esta en la clase `App`
 
 ```C#
